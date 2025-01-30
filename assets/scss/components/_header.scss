@@ -1,0 +1,131 @@
+header{
+    height: 20vh;
+    background-color: var(--grey900);
+}
+
+.nav{
+    height: 100%;
+    background-color: var(--primary3);
+    border-bottom-right-radius: 25px;
+    border-bottom-left-radius: 25px;
+
+    &__items{
+        display:flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 20vh;
+        padding-inline:0;
+
+        &__text a {
+            color: var(--grey100);
+            font-family: "Urbanist", sans-serif;
+            font-size: 3rem;
+        }
+
+        & li {
+            list-style-type: none;
+        }
+
+        &__logo{
+            width:106px;
+            height: 58px;
+        }
+
+        @media screen  and (max-width:1024px ) {
+
+            &__text{
+                display: none;
+            }
+            .menu{
+                display: block;
+            }
+
+            &__logo{
+                width:81px;
+                height: auto;
+            }
+
+        }
+    }
+}
+@media screen  and (max-width:1024px ) {
+    header{
+        height: 12vh;
+    }
+
+    .nav__items{
+        height: 12vh;
+    }
+}
+.menu{
+    display: none;
+}
+
+.menu img {
+    width: 40px;
+    height: auto;
+}
+
+.menu:hover{
+    cursor: pointer;
+}
+
+.off-screen-menu{
+    display: none;
+    background-image:url("../img/OffScreenMenu.svg");
+    width:240px;
+    height: 432px;
+    position: fixed;
+    top:54px;
+    right: 20px;
+    z-index: 1000; 
+}
+.menu-container{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding-top: 40px;
+
+}
+
+.menu-container a {
+    display: block;
+    font-family: "Urbanist", sans-serif;
+    font-size: 2rem;
+    color: var(--grey100);
+    text-decoration: solid;
+    text-decoration-thickness: 2px;
+}
+
+.display{
+    transition: ease-in-out ;
+    transition-duration: 1s;
+    display: block;
+}
+
+.blur{
+    filter: blur(5px);
+}
+
+
+.underline{
+    position: relative;
+}
+.underline::before{
+    content: "";
+    position: absolute;
+    bottom: -16px;
+    left:5px;
+    right:0;
+    width:158px;
+    height: 5px;
+    border-radius: 50px;
+    background-color: var(--secondary2);
+}
+
+
+
+

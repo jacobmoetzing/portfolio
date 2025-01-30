@@ -1,0 +1,274 @@
+
+
+
+section.portfolio-section{
+    min-height: 150vh;
+    height: auto;
+    background-color: var(--grey900);
+    color:var(--grey100);
+
+
+    .section-title{
+        padding-top: 120px;
+        padding-bottom: 50px;
+    }
+    a.portfolio-btn{
+        display: block;
+        font-family: "Urbanist", sans-serif;
+        font-size: 1.5rem;
+        background-color: var(--secondary2);
+        color: var(--grey100);
+        border-radius: 10px;
+        width: 216px;
+        height: 66px;
+        text-align: center;
+        padding-top: 10px;
+        margin-top: 84px;
+        //margin-bottom: 100px;
+        margin-inline: auto;
+    }
+
+    .grid-container{
+
+
+        display: grid;
+        grid-template-columns: 1fr 2fr 1fr 2fr 1fr 2fr 1fr 2fr 1fr;
+        grid-template-rows: repeat(2,1fr);
+        grid-template-areas: 
+        "card1 card1 card2 card2 card3 card3 card4 card4 ."
+        ". card5 card5 card6 card6 card7 card7 card8 card8";
+        ;
+        gap: 22px 34px;
+        max-width: 1300px;
+        justify-content: center;
+        margin-inline: auto;
+
+        .card{
+            width:256px;
+            height: 256px;
+            border: 5px solid var(--secondary2);
+            border-radius: 15px;
+            background-position: center !important;
+            background-size: cover !important;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            h2{
+               text-align: center;
+            }
+            a.check-out{
+                
+                font-family: "Urbanist", sans-serif;
+                font-size: 1.1rem;
+                background-color: var(--accent2);
+                color: var(--grey900);
+                border-radius: 10px;
+                width: 148px;
+                height: 45px;
+                text-align: center;
+                padding-top: 10px;
+                margin-bottom: 42px;
+            }
+        }
+
+        .card *{
+            display: none;
+        }
+
+
+        .card1{
+            grid-area: card1;
+            background: var(--img-about1);
+        }
+        .card2{
+            grid-area: card2;
+            background: var(--img-about2);
+        }
+        .card3{
+            grid-area: card3;
+            background: var(--img-about3);
+        }
+        .card4{
+            grid-area: card4;
+            background: var(--img-about4);
+        }
+        .card5{
+            grid-area: card5;
+            background:     var(--img-about5);
+        }
+        .card6{
+            grid-area: card6;
+            background:     var(--img-about6);
+        }
+        .card7{
+            grid-area: card7;
+            background:     var(--img-about7);
+        }
+        .card8{
+            grid-area: card8;
+            background:     var(--img-about8);
+        }
+    }
+
+
+    .carousel-container{
+        position: relative;
+        display: none;
+        max-width: 600px;
+        height: 600px;
+        margin-inline: auto;
+
+
+    
+
+        .card *{
+            display: none;
+        }
+        .card{
+            display: none ;
+            position: absolute;
+            margin-top:100px;
+            left:0;
+            right:0;
+            margin-inline:auto;
+
+            width:256px; 
+            height:442px;
+            border: 5px solid var(--secondary2);
+            border-radius: 15px;
+            background-position: center !important;
+            background-size: cover !important;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            margin-inline:auto;
+
+            h2{
+                text-align: center;
+                padding-top: 100px;
+             }
+             a.check-out{
+                 
+                 font-family: "Urbanist", sans-serif;
+                 font-size: 1.1rem;
+                 background-color: var(--accent2);
+                 color: var(--grey900);
+                 border-radius: 10px;
+                 width: 148px;
+                 height: 45px;
+                 text-align: center;
+                 padding-top: 10px;
+                 margin-bottom: 100px;
+             }
+        }
+        .card1{
+            background: var(--img-about1);
+        }
+        .card2{
+            background: var(--img-about2);
+        }
+        .card3{
+            background: var(--img-about3);
+        }
+        .card4{
+            background: var(--img-about4);
+        }
+        .card5{
+            background:     var(--img-about5);
+        }
+        .card6{
+            background:     var(--img-about6);
+        }
+        .card7{
+            background:     var(--img-about7);
+        }
+        .card8{
+            background:     var(--img-about8);
+        }
+
+
+        a.btn-carousel{
+            position:absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 2rem;
+            color: var(--grey100);
+            background-color: var(--secondary2);
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            text-align: center;
+            padding-top: 10px;
+            img{
+                width: 30px;
+                height: 30px;
+                margin-inline:auto;
+                filter: invert(92%) sepia(6%) saturate(51%) hue-rotate(155deg) brightness(99%) contrast(94%);
+            }
+
+
+        
+        }
+    .prev{
+        left: 0;
+    }
+
+    .next{
+        right: 0;
+    }
+    a.btn-carousel:hover{
+        transition: cubic-bezier(0.075, 0.82, 0.165, 1);
+        background-color: var(--accent2);
+        cursor: pointer;
+        img{
+            filter: invert(5%) sepia(9%) saturate(5757%) hue-rotate(167deg) brightness(96%) contrast(100%);        }
+    }
+
+} 
+}
+
+
+@media screen and (max-width:1439px){
+    section.portfolio-section{
+        a.portfolio-btn{
+            margin-top: 50px;
+        }
+        .grid-container{
+            display: none;
+        }
+        .carousel-container{
+            display: block;
+
+            .card{
+                display:none;
+                transition: ease-in-out;
+            }
+
+        }
+
+
+        .section-title{
+            padding-top: 50px;
+            padding-bottom: 50px;
+            text-align: center;
+        }
+    }
+
+
+    
+
+}
+
+@media screen and (max-width: 425px){
+    section.portfolio-section{
+        a.portfolio-btn{
+            margin-top: 50px;
+            width:148px;
+            height: 45px;
+            font-size: 1rem;
+        }
+        
+    }
+}

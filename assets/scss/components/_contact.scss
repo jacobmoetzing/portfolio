@@ -1,0 +1,126 @@
+section.contact-section{
+    background: var(--gradient3);
+    height: auto;
+    min-height: 150vh;
+
+
+    .section-title{
+        color:var(--grey100);
+        margin-bottom: 100px;
+    }
+
+    form{
+        display:flex;
+        flex-direction: column;
+        justify-content: space-around;
+        align-items: center;
+        gap: 60px;
+        max-width: 1200px;
+        margin-inline: auto;
+        
+        
+
+        #email, #message{
+            padding: 10px;
+            width: 85%;
+            background-color: var(--grey300);
+            font-size: 2.5rem;
+            font-family: "Urbanist", sans-serif;
+            border-radius: 15px;
+            border: none;
+            box-shadow: var(--box-shadow2);
+            color: var(--grey100); 
+        }
+
+        #email{
+            height: 83px;
+            background-color: var(--grey300);
+            font-size: 2.5rem;
+            font-family: "Urbanist", sans-serif;
+
+        }
+
+        #message{
+            min-height: 377px;
+            resize: none;
+        }
+
+        #email:focus, #message:focus{
+            outline: 5px solid var(--accent2);
+        }
+
+        .submit{
+           width: 216px;
+           height: 69px;
+           background-color: var(--secondary2);
+           border-radius: 10px;
+           box-shadow: var(--box-shadow1);
+           font-size: 2rem;
+           font-family: "Urbanist", sans-serif;
+           color: var(--grey100);
+           align-self: flex-start;
+           margin-left: 80px
+        }
+
+        ::placeholder{
+            color: var(--grey100);
+        }
+
+        #error{
+            display: none;
+            color:var(--grey100);
+            background-color: red;
+            padding:10px;
+            border-radius:10px;
+        }  
+    }
+
+}
+
+
+@media screen and (max-width:1439px){
+    section.contact-section{
+        .section-title{
+            text-align: center;
+        }
+    }
+}
+
+
+@media screen and (max-width: 768px){
+    section.contact-section{
+    
+    
+        .section-title{
+            padding-top: 100px;
+            text-align: center;
+        }
+    
+        form{
+            
+            #email{
+                height: 50px;
+                font-size: 1.5rem;
+            }
+    
+            #message{
+                min-height: 233px;
+                font-size: 1.5rem;
+            }
+    
+    
+            .submit{
+               width: 157px;
+               height: 50px;
+               margin-left: 0;
+               align-self: center;
+               font-size: 1.5rem;
+            }
+    
+            ::placeholder{
+                text-align: center;
+            }
+        }
+    
+    } 
+} 
