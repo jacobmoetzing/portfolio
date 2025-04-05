@@ -30,7 +30,7 @@ form.addEventListener("submit", (e)=>{
         messages.push("Invalid E-mail");
     }
 
-    if (!regexMail.test(email.value)){
+    else if (!regexMail.test(email.value)){
         messages.push("Invalid E-mail");
     }
 
@@ -47,16 +47,29 @@ form.addEventListener("submit", (e)=>{
     }
     
     else{
-        fetch("https://reqres.in/api/users",{//dummy, replace later!
-            method: "POST",
-            headers: {
-                "Content-Type":"application/x-www-form-urlencoded"
-            },
-            body: data,
-        }).then(res=> res.json())
-        .then(data=>console.log(data))
-        .catch(error=>console.log(error))
+        let xhr = new XMLHttpRequest();
+        xhr.open("POST", "/send");
+        xhr.setRequestHeader("Content-Type", "application/x-www-form-urlencoded");
+        xhr.onload = function() {
+            if (xhr.status === 200) {
+                console.log(xhr.responseText);
+                const email = encodeURIComponent(document.querySelector("#email").value);
+                const message = encodeURIComponent(document.querySelector("#message").value);
+                console.log("E-mail:", email);
+                console.log("Message:", message);
+                window.location.href = `/success?email=${email}&message=${message}`;
+            } else {
+                console.error("Error:", xhr.statusText);
+            }
+        };
+        xhr.onerror = function() {
+            console.error("Request failed");
+        };
 
+        console.log("Daten gesendet:", data.toString());
+        xhr.send(data);
+
+        
         
     }
 })
