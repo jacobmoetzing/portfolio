@@ -1,0 +1,126 @@
+:root {
+    --clr-bg: #0f172a;
+    --clr-surface: #1e293b;
+    --clr-accent: #14b8a6;
+    --clr-accent-hover: #0d9488;
+    --clr-text: #f1f5f9;
+    --clr-text-muted: #94a3b8;
+    --font-main: 'Inter', sans-serif;
+    --radius: 0.75rem;
+    --shadow: 0 6px 24px rgba(0, 0, 0, 0.3);
+  }
+  
+  * {
+    box-sizing: border-box;
+  }
+  
+  html {
+    font-size: 16px;
+  }
+  
+  body {
+    margin: 0;
+    padding: 1rem;
+    font-family: var(--font-main);
+    background-color: var(--clr-bg);
+    color: var(--clr-text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+  }
+  
+  .success-container {
+    background-color: var(--clr-surface);
+    padding: 2rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    width: 100%;
+    max-width: 480px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    animation: fadeIn 0.5s ease-out;
+  }
+  
+  h1 {
+    font-size: 1.75rem;
+    color: var(--clr-accent);
+    margin: 0;
+  }
+  
+  p {
+    font-size: 1rem;
+    color: var(--clr-text-muted);
+    line-height: 1.6;
+    word-break: break-word;
+  }
+  
+  p strong {
+    color: var(--clr-text);
+  }
+  
+  button {
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 0.5rem;
+    background-color: var(--clr-accent);
+    color: white;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+  }
+  
+  button:hover {
+    background-color: var(--clr-accent-hover);
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Media Queries */
+  
+  @media (max-width: 768px) {
+    .success-container {
+      padding: 1.5rem;
+    }
+  
+    h1 {
+      font-size: 1.5rem;
+    }
+  
+    p {
+      font-size: 0.95rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    html {
+      font-size: 15px;
+    }
+  
+    .success-container {
+      padding: 1.25rem;
+      gap: 1rem;
+    }
+  
+    h1 {
+      font-size: 1.35rem;
+    }
+  
+    button {
+      font-size: 0.95rem;
+      padding: 0.65rem 1.2rem;
+    }
+  }
+  
