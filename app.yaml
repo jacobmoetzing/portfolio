@@ -1,0 +1,16 @@
+runtime: nodejs18
+entrypoint: npm run start
+
+handlers:
+- url: /static
+  static_dir: assets
+
+- url: /.*
+  script: auto
+  secure: always
+  redirect_http_response_code: 301
+
+env_variables:
+  ENV: 'production'
+  SECRET_KEY: 'your-secret-key'
+  DATABASE_URL: 'your-database-url'

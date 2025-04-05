@@ -3,12 +3,13 @@ import fs from "fs"
 import path from "path"
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import "dotenv/config";
     
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
 
 const app = express(); 
-const port = 3030;
+const port = process.env.PORT || 3000;
 const htmlPath = path.join(__dirname, "/assets/pages/index.html")
 const staticPath = path.join(__dirname, "/assets")
 
