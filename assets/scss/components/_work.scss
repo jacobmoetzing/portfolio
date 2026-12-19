@@ -1,0 +1,98 @@
+.work{
+    padding-top: var(--space-section);
+
+    &__grid{
+        display: grid;
+        gap: 3rem;
+        margin-top: clamp(2rem, 4vw, 3.5rem);
+    }
+}
+
+.project{
+    &__image{
+        margin-bottom: 1.25rem;
+        overflow: hidden;
+        aspect-ratio: 3 / 2;
+        background: var(--surface);
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+        transition: clip-path .45s cubic-bezier(.2, .8, .2, 1);
+
+        img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+
+    &:hover &__image{
+        clip-path: polygon(0 12%, 100% 0, 100% 88%, 0 100%);
+    }
+
+    p{
+        margin-top: .5rem;
+        max-width: 48ch;
+    }
+
+    &__tags{
+        display: flex;
+        flex-wrap: wrap;
+        gap: .25rem 1.25rem;
+        margin-top: .5rem;
+        color: var(--muted);
+        font-size: 1rem;
+    }
+
+    &__link{
+        display: inline-block;
+        margin-top: .5rem;
+        padding-block: .4rem;
+    }
+}
+
+@media (min-width: 760px){
+    .work__grid{
+        grid-template-columns: 7fr 5fr;
+        grid-template-areas:
+            "honey honey"
+            "game gallery"
+            "game discord";
+        gap: 4rem 2.5rem;
+    }
+
+    .project--honey{
+        grid-area: honey;
+
+        .project__image{
+            aspect-ratio: 21 / 9;
+        }
+
+        h3{
+            font-size: var(--text-h2);
+        }
+    }
+
+    // As tall as the two projects beside it
+    .project--game{
+        grid-area: game;
+        display: flex;
+        flex-direction: column;
+
+        .project__image{
+            flex: 1;
+            aspect-ratio: auto;
+        }
+
+        img{
+            position: absolute;
+            inset: 0;
+        }
+    }
+
+    .project--gallery{
+        grid-area: gallery;
+    }
+
+    .project--discord{
+        grid-area: discord;
+    }
+}

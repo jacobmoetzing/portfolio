@@ -1,0 +1,25 @@
+.wrap{
+    width: min(100% - 2rem, 77.5rem);
+    margin-inline: auto;
+}
+
+@media (min-width: 640px){
+    .wrap{
+        width: min(100% - 5rem, 77.5rem);
+    }
+}
+
+.skip{
+    position: fixed;
+    top: .5rem;
+    left: .5rem;
+    z-index: 20;
+    padding: .75rem 1.25rem;
+    background: var(--fill);
+    color: var(--on-fill);
+    transform: translateY(-200%);
+
+    &:focus{
+        transform: none;
+    }
+}

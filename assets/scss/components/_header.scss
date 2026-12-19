@@ -1,134 +1,82 @@
-header{
-    height: 20vh;
-    background-color: var(--grey900);
-}
-
-.nav{
-    height: 100%;
-    background-color: var(--primary3);
-    border-bottom-right-radius: 25px;
-    border-bottom-left-radius: 25px;
-
-    &__items{
-        display:flex;
-        justify-content: space-between;
-        align-items: center;
-        height: 20vh;
-        padding-inline:0;
-
-        &__text a {
-            color: var(--grey100);
-            font-family: "Urbanist", sans-serif;
-            font-size: 3rem;
-        }
-
-        & li {
-            list-style-type: none;
-        }
-
-        &__logo{
-            width:106px;
-            height: 58px;
-        }
-
-        @media screen  and (max-width:1024px ) {
-
-            &__text{
-                display: none;
-            }
-            .menu{
-                display: block;
-            }
-
-            &__logo{
-                width:81px;
-                height: auto;
-            }
-
-        }
-    }
-}
-@media screen  and (max-width:1024px ) {
-    header{
-        height: 12vh;
-    }
-
-    .nav__items{
-        height: 12vh;
-    }
-}
-.menu{
-    display: none;
-    padding: 0;
-    border: none;
-    background: none;
-}
-
-.menu img {
-    width: 40px;
-    height: auto;
-}
-
-.menu:hover{
-    cursor: pointer;
-}
-
-.off-screen-menu{
-    display: none;
-    background-image:url("../img/OffScreenMenu.svg");
-    width:240px;
-    height: 432px;
-    position: fixed;
-    top:54px;
-    right: 20px;
-    z-index: 1000; 
-}
-.menu-container{
-    height: 100%;
+.header{
     display: flex;
-    flex-direction: column;
-    justify-content: center;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 20px;
-    padding-top: 40px;
+    justify-content: space-between;
+    column-gap: 2.5rem;
+    padding-block: 1rem;
 
+    a{
+        color: var(--text);
+        text-decoration: none;
+    }
+
+    &__home{
+        padding-block: .5rem;
+    }
+
+    .logo{
+        width: 4.5rem;
+        height: auto;
+    }
+
+    &__nav{
+        order: 3;
+        display: flex;
+        gap: 1.75rem;
+        width: 100%;
+
+        a{
+            padding-block: .6rem;
+            text-decoration: underline 2px transparent;
+            text-underline-offset: .4em;
+            transition: text-decoration-color .2s;
+
+            &:hover{
+                text-decoration-color: var(--link);
+            }
+        }
+    }
+
+    &__tools{
+        display: flex;
+        align-items: center;
+        gap: .25rem;
+
+        a, button{
+            display: grid;
+            place-items: center;
+            width: 2.75rem;
+            height: 2.75rem;
+            border-radius: 6px;
+
+            &:hover{
+                background: color-mix(in srgb, var(--text) 12%, transparent);
+            }
+        }
+    }
 }
 
-.menu-container a {
-    display: block;
-    font-family: "Urbanist", sans-serif;
-    font-size: 2rem;
-    color: var(--grey100);
-    text-decoration: solid;
-    text-decoration-thickness: 2px;
+.theme-toggle{
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+
+    // Does nothing without JavaScript
+    html:not(.js) &{
+        display: none !important;
+    }
 }
 
-.display{
-    transition: ease-in-out ;
-    transition-duration: 1s;
-    display: block;
+@media (min-width: 640px){
+    .header{
+        padding-block: 1.5rem;
+
+        &__nav{
+            order: 0;
+            width: auto;
+            margin-left: auto;
+        }
+    }
 }
-
-.blur{
-    filter: blur(5px);
-}
-
-
-.underline{
-    position: relative;
-}
-.underline::before{
-    content: "";
-    position: absolute;
-    bottom: -16px;
-    left:5px;
-    right:0;
-    width:158px;
-    height: 5px;
-    border-radius: 50px;
-    background-color: var(--secondary2);
-}
-
-
-
-

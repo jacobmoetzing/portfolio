@@ -1,53 +1,58 @@
-/* 1. Use a more-intuitive box-sizing model */
-*, *::before, *::after {
+*, *::before, *::after{
     box-sizing: border-box;
-  }
-  
-  /* 2. Remove default margin */
-  * {
+}
+
+*{
     margin: 0;
-  }
-  
-  body {
-    /* 3. Add accessible line-height */
-    line-height: 1.5;
-    /* 4. Improve text rendering */
+}
+
+html{
+    scroll-padding-top: 6rem;
+    -webkit-text-size-adjust: 100%;
+}
+
+body{
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--text);
+    overflow-x: clip;
     -webkit-font-smoothing: antialiased;
-    
-  }
-  
-  /* 5. Improve media defaults */
-  img, picture, video, canvas, svg {
+}
+
+img, svg{
     display: block;
     max-width: 100%;
-  }
-  
-  /* 6. Inherit fonts for form controls */
-  input, button, textarea, select {
-    font: inherit;
-  }
-  
-  /* 7. Avoid text overflows */
-  p, h1, h2, h3, h4, h5, h6 {
-    overflow-wrap: break-word;
-  }
-  
-  /* 8. Improve line wrapping */
-  p {
-    text-wrap: pretty;
-  }
-  h1, h2, h3, h4, h5, h6 {
-    text-wrap: balance;
-  }
-  
-  /*
-    9. Create a root stacking context
-  */
-  #root, #__next {
-    isolation: isolate;
-  }
+}
 
-  a, a:visited, a:hover{
-    text-decoration: none;
-    color:black;
-  }
+button{
+    font: inherit;
+    color: inherit;
+}
+
+ul{
+    padding: 0;
+    list-style: none;
+}
+
+a{
+    color: var(--link);
+    text-underline-offset: .2em;
+}
+
+:focus-visible{
+    outline: 3px solid var(--link);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: no-preference){
+    html{
+        scroll-behavior: smooth;
+    }
+}
+
+@media (prefers-reduced-motion: reduce){
+    *, *::before, *::after{
+        animation: none !important;
+        transition: none !important;
+    }
+}

@@ -1,0 +1,32 @@
+// Components use only these roles. The palette itself is in _colors.scss.
+:root{
+    color-scheme: dark;
+    --bg: var(--grey900);
+    --surface: var(--primary3);
+    --text: var(--grey100);
+    --muted: color-mix(in srgb, var(--grey100) 75%, var(--grey900));
+    --line: var(--grey300);
+    --accent: var(--secondary2);      // large headings
+    --link: var(--accent2);           // links and focus ring
+    --fill: var(--secondary2);        // buttons and the hero shape
+    --on-fill: var(--grey900);
+
+    --text-name: clamp(3.5rem, 10.5vw, 9.5rem);
+    --text-h2: clamp(2rem, 5vw, 3.75rem);
+    --text-h3: clamp(1.35rem, 2.2vw, 1.9rem);
+    --text-lead: clamp(1.2rem, 2vw, 1.6rem);
+    --space-section: clamp(4.5rem, 10vw, 9rem);
+
+    // The hero shape: 407 x 497, with its top and bottom edges slanted
+    --slant: polygon(20% 31.9%, 100% 0, 84.8% 68.4%, 0 100%);
+}
+
+:root[data-theme="light"]{
+    color-scheme: light;
+    --bg: var(--grey100);
+    --surface: #fff;
+    --text: var(--grey900);
+    --muted: var(--grey300);
+    --accent: var(--secondary3);
+    --link: var(--primary1);
+}

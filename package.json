@@ -2,16 +2,11 @@
   "name": "jacobmoetzingportfolio",
   "version": "1.0.0",
   "description": "Jacob Mötzing's Portfolio - Web Developer, UI/UX Designer, Game Developer",
-  "main": "app.js",
   "type": "module",
   "scripts": {
-    "dev": "concurrently \"npm run dev:vite\" \"npm run dev:server\"",
-    "dev:vite": "vite",
-    "dev:server": "nodemon --watch app.js --watch assets/pages --ext js,ejs app.js",
-    "build": "vite build",
-    "preview": "vite preview",
-    "start": "node app.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
   },
   "keywords": [
     "portfolio",
@@ -28,23 +23,14 @@
   "bugs": {
     "url": "https://github.com/JacobMoetzing/Portfolio/issues"
   },
-  "homepage": "https://jacobmoetzing.dev",
+  "homepage": "https://jacob-moetzing.me",
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=20.9.0"
   },
   "dependencies": {
-    "dotenv": "^16.4.7",
-    "ejs": "^3.1.10",
-    "express": "^4.21.2",
-    "express-rate-limit": "^7.4.0",
-    "helmet": "^8.0.0"
-  },
-  "devDependencies": {
-    "concurrently": "^9.0.1",
-    "nodemon": "^3.1.9",
-    "sass": "^1.77.8",
-    "terser": "^5.31.3",
-    "vite": "^5.3.4",
-    "vite-imagetools": "^6.2.9"
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sass": "^1.109.0"
   }
 }

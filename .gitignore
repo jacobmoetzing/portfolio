@@ -1,5 +1,6 @@
 # Build outputs
-dist/
+.next/
+out/
 build/
 
 # Dependencies

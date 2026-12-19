@@ -1,10 +1,7 @@
-runtime: nodejs18
+runtime: nodejs22
 entrypoint: npm run start
 
 handlers:
-- url: /static
-  static_dir: assets
-
 - url: /.*
   script: auto
   secure: always

@@ -1,0 +1,38 @@
+.services{
+    padding-top: var(--space-section);
+
+    &__list{
+        display: grid;
+        margin-top: clamp(2rem, 4vw, 3.5rem);
+
+        > div{
+            padding-block: 1.75rem;
+            border-top: 1px solid var(--line);
+        }
+
+        p{
+            max-width: 42ch;
+            margin-top: .75rem;
+        }
+    }
+}
+
+@media (min-width: 860px){
+    .services__list{
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        border-block: 1px solid var(--line);
+
+        > div{
+            padding: 2.25rem 2rem;
+            border-top: 0;
+
+            &:first-child{
+                padding-left: 0;
+            }
+
+            + div{
+                border-left: 1px solid var(--line);
+            }
+        }
+    }
+}

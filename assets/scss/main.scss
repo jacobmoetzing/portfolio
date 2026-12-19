@@ -1,8 +1,18 @@
-
-
-@use "themes";
-@use "base";
-@use "layout";
-@use "utils";
-@use "components";
-@use "pages";
+@use "themes/colors";
+@use "themes/tokens";
+@use "base/reset";
+@use "base/typo";
+@use "layout/wrap";
+@use "components/buttons";
+@use "components/header";
+@use "components/hero";
+@use "components/skeleton";
+@use "components/work";
+@use "components/services";
+@use "components/about";
+@use "components/contact";
+@use "components/hold-button";
+@use "components/footer";
+@use "components/hint";
+@use "components/missing";
+@use "components/theme-wipe";

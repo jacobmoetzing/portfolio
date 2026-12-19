@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "title": "Jacob Mötzing | Web, UI/UX and game development",
+    "description": "Portfolio of Jacob Mötzing, a web and game developer and UI/UX designer in Germany."
+  },
+  "skip": "Skip to content",
+  "nav": { "label": "Main", "home": "Jacob Mötzing, home", "work": "Work", "about": "About", "contact": "Contact" },
+  "lightTheme": "Light theme",
+  "hero": {
+    "lead": "I build websites and games, and design how they look and work.",
+    "contact": "Get in touch",
+    "cv": "Download CV (German)",
+    "alt": "Portrait of Jacob Mötzing"
+  },
+  "work": {
+    "title": "Selected work",
+    "open": "View project",
+    "projects": {
+      "honey": { "title": "Hunter Honey", "text": "Design for an online shop that sells honey.", "tags": ["UI/UX design", "E-commerce"], "alt": "Wireframe sketches on paper" },
+      "game": { "title": "Basic Web Game", "text": "A small game that runs in the browser.", "tags": ["Game development"], "alt": "Glowing sign that reads Game over" },
+      "gallery": { "title": "Image Gallery", "text": "A website for browsing a collection of images.", "tags": ["Web development"], "alt": "Laptop showing a page of photos" },
+      "discord": { "title": "Discord Bot", "text": "A bot that works inside Discord servers.", "tags": ["Backend"], "alt": "Phone showing app icons" }
+    }
+  },
+  "services": {
+    "title": "What I do",
+    "items": [
+      { "title": "Web development", "text": "I turn ideas into interactive websites that look good and are easy to use." },
+      { "title": "UI/UX design", "text": "I design interfaces that people understand at once and enjoy using." },
+      { "title": "Game development", "text": "As a gamer myself, I love building worlds that pull you in." }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "alt": "Jacob Mötzing in a yellow oval, with a JM signature",
+    "text": "I'm Jacob Mötzing, a web and game developer and UI/UX designer living in Germany. I have learned a lot from many challenging projects, and I aim for the highest quality in each one.",
+    "facts": [
+      { "label": "Education", "value": "Upper secondary school, Abitur (university entrance qualification) expected in 2027" },
+      { "label": "Languages", "value": "German (native), English (very good)" },
+      { "label": "Programming", "value": "JavaScript, HTML and CSS (very good), C# (basics)" },
+      { "label": "Tools", "value": "Express, EJS, Unity, Figma, Photoshop (basics), MS Office (very good)" },
+      { "label": "Strengths", "value": "Empathy, teamwork, problem-solving" },
+      { "label": "Interests", "value": "Gaming, game development, web development, web design, digital law, school orchestra" }
+    ]
+  },
+  "contact": {
+    "title": "Write to me",
+    "text": "Have a project in mind, or a question about my work? Send me an email.",
+    "subject": "Portfolio inquiry",
+    "send": "Send email",
+    "hold": "Hold to write an email",
+    "keepHolding": "Keep holding until the button is full.",
+    "release": "Let go to open your email app.",
+    "opening": "Opening your email app",
+    "direct": "Or write directly to",
+    "social": "Social profiles"
+  },
+  "notFound": { "title": "Page not found", "text": "This address doesn't exist. It may have moved, or the link has a typo.", "back": "Go to the homepage" }
+}

@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "title": "Jacob Mötzing | Web-, UI/UX- und Spieleentwicklung",
+    "description": "Portfolio von Jacob Mötzing: Web- und Spieleentwicklung sowie UI/UX-Design aus Deutschland."
+  },
+  "skip": "Zum Inhalt springen",
+  "nav": { "label": "Hauptmenü", "home": "Jacob Mötzing, Startseite", "work": "Projekte", "about": "Über mich", "contact": "Kontakt" },
+  "lightTheme": "Helles Design",
+  "hero": {
+    "lead": "Ich entwickle Websites und Spiele und gestalte, wie sie aussehen und funktionieren.",
+    "contact": "Schreib mir",
+    "cv": "Lebenslauf laden",
+    "alt": "Porträt von Jacob Mötzing"
+  },
+  "work": {
+    "title": "Ausgewählte Projekte",
+    "open": "Projekt ansehen",
+    "projects": {
+      "honey": { "title": "Hunter Honey", "text": "Design für einen Onlineshop, der Honig verkauft.", "tags": ["UI/UX-Design", "Onlinehandel"], "alt": "Wireframe-Skizzen auf Papier" },
+      "game": { "title": "Browserspiel", "text": "Ein kleines Spiel, das direkt im Browser läuft.", "tags": ["Spieleentwicklung"], "alt": "Leuchtschrift mit den Worten Game over" },
+      "gallery": { "title": "Bildergalerie", "text": "Eine Website zum Stöbern in einer Bildersammlung.", "tags": ["Webentwicklung"], "alt": "Laptop mit einer Seite voller Fotos" },
+      "discord": { "title": "Discord-Bot", "text": "Ein Bot, der auf Discord-Servern arbeitet.", "tags": ["Backend"], "alt": "Smartphone mit App-Symbolen" }
+    }
+  },
+  "services": {
+    "title": "Was ich mache",
+    "items": [
+      { "title": "Webentwicklung", "text": "Ich mache aus Ideen interaktive Websites, die gut aussehen und leicht zu bedienen sind." },
+      { "title": "UI/UX-Design", "text": "Ich gestalte Oberflächen, die man sofort versteht und gern benutzt." },
+      { "title": "Spieleentwicklung", "text": "Ich spiele selbst gern und liebe es, Welten zu bauen, die einen hineinziehen." }
+    ]
+  },
+  "about": {
+    "title": "Über mich",
+    "alt": "Jacob Mötzing in einem gelben Oval mit der Unterschrift JM",
+    "text": "Ich bin Jacob Mötzing, entwickle Websites und Spiele, gestalte Benutzeroberflächen und lebe in Deutschland. Aus vielen anspruchsvollen Projekten habe ich viel gelernt, und bei jedem ist mir höchste Qualität wichtig.",
+    "facts": [
+      { "label": "Ausbildung", "value": "Gymnasiale Oberstufe, Abitur voraussichtlich 2027" },
+      { "label": "Sprachen", "value": "Deutsch (Muttersprache), Englisch (sehr gut)" },
+      { "label": "Programmieren", "value": "JavaScript, HTML und CSS (sehr gut), C# (Grundkenntnisse)" },
+      { "label": "Werkzeuge", "value": "Express, EJS, Unity, Figma, Photoshop (Grundkenntnisse), MS Office (sehr gut)" },
+      { "label": "Stärken", "value": "Empathie, Teamfähigkeit, Problemlösefähigkeit" },
+      { "label": "Interessen", "value": "Gaming, Spieleentwicklung, Webentwicklung, Webdesign, Digital Law, Schulorchester" }
+    ]
+  },
+  "contact": {
+    "title": "Schreib mir",
+    "text": "Du hast ein Projekt im Kopf oder eine Frage zu meiner Arbeit? Schick mir eine E-Mail.",
+    "subject": "Anfrage über das Portfolio",
+    "send": "E-Mail schreiben",
+    "hold": "Für E-Mail gedrückt halten",
+    "keepHolding": "Halte weiter, bis der Button voll ist.",
+    "release": "Loslassen, um deine E-Mail-App zu öffnen.",
+    "opening": "E-Mail-App wird geöffnet",
+    "direct": "Oder schreib direkt an",
+    "social": "Soziale Profile"
+  },
+  "notFound": { "title": "Seite nicht gefunden", "text": "Diese Adresse gibt es nicht. Vielleicht wurde sie verschoben, oder der Link enthält einen Tippfehler.", "back": "Zur Startseite" }
+}

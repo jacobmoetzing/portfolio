@@ -1,0 +1,79 @@
+.hold{
+    margin-top: 2.5rem;
+
+    &__button{
+        position: relative;
+        width: min(100%, 22rem);
+        min-height: 4.5rem;
+        overflow: hidden;
+        background: none;
+        border-color: var(--text);
+        color: var(--text);
+        touch-action: manipulation;
+        user-select: none;
+        -webkit-user-select: none;
+        -webkit-touch-callout: none;
+    }
+
+    // A filled copy of the button, uncovered from left to right
+    &__fill{
+        position: absolute;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        background: var(--fill);
+        color: var(--on-fill);
+        clip-path: inset(0 100% 0 0);
+        transition: clip-path .25s ease-out;
+    }
+
+    &__tick{
+        position: absolute;
+        width: 2.5rem;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 4;
+        stroke-linecap: square;
+        stroke-dasharray: 1;
+        stroke-dashoffset: 1;
+        visibility: hidden;
+    }
+
+    &__message{
+        min-height: 1.55em;
+        margin-block: .75rem 1rem;
+    }
+}
+
+.hold__button.is-holding{
+    .hold__fill{
+        --hold: 800ms; // keep in step with HOLD_MS in HoldButton.js
+        clip-path: inset(0);
+        transition: clip-path var(--hold) linear;
+    }
+}
+
+.hold__button.is-done{
+    border-color: var(--fill);
+
+    .hold__fill{
+        clip-path: inset(0);
+    }
+
+    .hold__fill .hold__label{
+        visibility: hidden;
+    }
+
+    .hold__tick{
+        visibility: visible;
+        stroke-dashoffset: 0;
+        transition: stroke-dashoffset .4s cubic-bezier(.65, 0, .35, 1);
+    }
+}
+
+// Filling would be motion, so the message under the button does the job
+@media (prefers-reduced-motion: reduce){
+    .hold__button.is-holding .hold__fill{
+        clip-path: inset(0 100% 0 0);
+    }
+}

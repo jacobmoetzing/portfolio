@@ -1,0 +1,35 @@
+.hint{
+    position: fixed;
+    inset: auto 1rem 1rem;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    max-width: 26rem;
+    padding: .5rem .5rem .5rem 1.25rem;
+    border-radius: 6px;
+    background: var(--text);
+    color: var(--bg);
+
+    a{
+        color: inherit;
+    }
+
+    button{
+        display: grid;
+        flex: none;
+        place-items: center;
+        width: 2.75rem;
+        height: 2.75rem;
+        padding: 0;
+        border: 0;
+        background: none;
+        cursor: pointer;
+    }
+
+    :focus-visible{
+        outline-color: currentColor;
+        outline-offset: 0;
+    }
+}

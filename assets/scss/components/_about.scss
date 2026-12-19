@@ -1,230 +1,63 @@
-section.about-section {
-  height: auto;
-  background: var(--gradient2);
+.about{
+    display: grid;
+    gap: 2.5rem;
+    padding-block: var(--space-section);
 
-    .about-title{
-        color:var(--grey100);
-        padding-top: 120px;
-    }
+    &__image{
+        width: min(70%, 20rem);
+        aspect-ratio: 433 / 620;
 
-    .content-container{
-
-        display: flex;
-        justify-content: center;
-
-            .image-container{
-                &__img{
-                    width: 433px;
-                    height:599px;
-                    object-fit: contain;
-                }
-
-                padding-left: 100px;
-            }
-            
-            .info-container{
-                display: flex;
-                flex-direction: column;
-                align-items: center;
-                padding-left: 34px;
-                &__about-intro{
-                    color: var(--grey100);
-                    width: 733px;
-                    height: 177px;
-                    border: 5px solid var(--accent2);
-                    border-radius: 25px;
-                    h3{
-                        padding-top: 22px;
-                        padding-left: 20px;
-                        padding-bottom: 5px;
-                        line-height: 1.2;
-                    }
-                }
-        
-                &__about-skills{
-                    padding: 30px;
-                    display: grid;
-                    gap:  0 30px;
-                    grid-template-columns: 202px 1fr 202px;
-                    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 2fr 1fr 1fr;
-                    grid-template-areas: 
-                    "skill-set skill-set ."
-                    "skill-set skill-set education"
-                    ". . education"
-                    "languages . ."
-                    "languages soft-skills soft-skills"
-                    ". soft-skills soft-skills"
-                    "tech-skills tech-skills ."
-                    "tech-skills tech-skills interests"
-                    ". . interests"
-                    
-                    ;
-                    .skill-set, .education, .languages, .soft-skills, .tech-skills, .interests{
-                        color: var(--grey100);
-                        border: 5px solid var(--secondary2);
-                        border-radius: 25px;
-                        width: 310px;
-                        height:100px;
-                        object-fit: cover;
-                        background-size: cover !important;
-                        background-position: center !important;
-                        padding-left: 20px;
-                        padding-top: 10px;
-
-                        h3{
-                            line-height: 1.2;
-                        }
-                        p{
-                            line-height: 1.2;
-                        }
-                    }
-                    .education,.languages,.interests{
-                        width: 202px;
-                    }
-                    .soft-skills{
-                        color:var(--grey900)
-                    }
-
-                    .skill-set{
-                        grid-area: skill-set;
-                        background: linear-gradient(rgba(72, 72, 72, 0.416), rgba(72, 72, 72, 0.416)), var(--img-skill-set);
-                    }
-                    .education{
-                        grid-area: education;
-                        background: linear-gradient(rgba(72, 72, 72, 0.416), rgba(72, 72, 72, 0.416)), var(--img-education);
-                    }
-                    .languages{
-                        grid-area: languages;
-                        background: linear-gradient(rgba(72, 72, 72, 0.416), rgba(72, 72, 72, 0.416)), var(--img-languages);
-                    }
-                    .soft-skills{
-                        grid-area: soft-skills;
-                        background: linear-gradient(rgba(72, 72, 72, 0.416), rgba(72, 72, 72, 0.416)), var(--img-soft-skills);
-                    }
-                    .tech-skills{
-                        grid-area: tech-skills;
-                        align-self: end;
-                        background: linear-gradient(rgba(72, 72, 72, 0.416), rgba(72, 72, 72, 0.416)), var(--img-tech-skills);
-                        background-position: bottom !important;
-                        
-
-                        .img-container{
-                            padding-top: 10px;
-                            display: flex;
-                            height: 50%;
-                            gap:7px;
-                            img{
-                                width: 32px;
-                                height: auto;
-                                align-self: flex-start;
-                             }
-        
-                             .horizontal-container img {
-                                width: 16px;
-                             }
-
-                             img:last-child{
-                                align-self: center;
-                             }
-
-                             
-                                
-                        }
-                     
-                    
-                    }
-
-
-                    .interests{
-                        grid-area: interests;
-                        background: linear-gradient(rgba(72, 72, 72, 0.416), rgba(72, 72, 72, 0.416)), var(--img-interests);
-                    }
-                } 
-
-        
-            }
-
-    }
-
-
-
-
-
-
-
-
-
-
-}
-
-@media screen and (max-width: 1439px){
-    section.about-section{
-        .about-title{
-            text-align: center;
+        &::after{
+            border-radius: 50%;
         }
 
-        .content-container{
-            flex-direction: column;
-            align-items: center;
-            justify-content: flex-start;
-
-            .image-container{
-                padding-bottom: 50px;
-                padding-left: 200px;
-
-                img{
-                    width:60%;
-                    height: auto;
-                }
-            }
+        img{
+            width: 100%;
+            height: auto;
         }
     }
-    
-}
 
-@media screen and (max-width:768px){
-    section.about-section{
-        .content-container{
-            align-items: flex-start;
-            .image-container{
-                img{
-                    display: none;
-                }
-            }
-            .info-container{
-                padding-inline: 15px;
-                &__about-intro{
-                    width: 100%;
-                    height: auto;
-                }
-                &__about-skills{
-                   display: flex;
-                   flex-direction: column;
-                   gap:10px; 
-                    .skill-set, .education, .languages, .soft-skills, .tech-skills, .interests{
-                        align-self: center;
-                    }
-                }
-            }
-        }
+    &__text{
+        max-width: 38ch;
+        margin-top: 1.5rem;
+        font-size: var(--text-lead);
+        line-height: 1.4;
     }
 }
 
+.facts{
+    margin-top: 2.5rem;
 
+    > div{
+        display: grid;
+        gap: .15rem 1.5rem;
+        padding-block: .9rem;
+        border-top: 1px solid var(--line);
+    }
 
+    dt{
+        color: var(--muted);
+    }
 
-
-.about-underline{
-    position: relative;
+    dd{
+        margin: 0;
+    }
 }
-.about-underline::before{
-    content: "";
-    position: absolute;
-    bottom: -2px;
-    left:5px;
-    right:0;
-    width:158px;
-    height: 5px;
-    border-radius: 50px;
-    background-color: var(--secondary2);
+
+@media (min-width: 480px){
+    .facts > div{
+        grid-template-columns: 8rem minmax(0, 1fr);
+    }
+}
+
+@media (min-width: 860px){
+    .about{
+        grid-template-columns: 5fr 7fr;
+        align-items: center;
+        gap: 4rem;
+
+        &__image{
+            width: min(100%, 27rem);
+        }
+    }
 }

@@ -1,55 +1,37 @@
-section.contact-section{
-    background: var(--gradient3);
-    height: auto;
-    min-height: 60vh;
-    padding-bottom: 100px;
+// A full-width field whose top edge follows the slant
+.contact{
+    --edge: clamp(2.5rem, 12vw, 11rem);
+    padding-top: calc(var(--edge) + 3rem);
+    padding-bottom: clamp(4rem, 8vw, 7rem);
+    background: var(--surface);
+    clip-path: polygon(0 var(--edge), 100% 0, 100% 100%, 0 100%);
 
-
-    .section-title{
-        color:var(--grey100);
-        margin-bottom: 100px;
+    h2{
+        font-size: clamp(2.75rem, 9vw, 7rem);
     }
 
-    .send-email{
+    // Keep the address in one piece if it fits on a line of its own
+    a{
+        display: inline-block;
+        overflow-wrap: anywhere;
+    }
+
+    &__text{
+        max-width: 34ch;
+        margin-top: 1.25rem;
+        font-size: var(--text-lead);
+        line-height: 1.4;
+    }
+
+    &__social{
         display: flex;
-        justify-content: center;
-        align-items: center;
-        width: 216px;
-        height: 69px;
-        margin-inline: auto;
-        background-color: var(--secondary2);
-        border-radius: 10px;
-        box-shadow: var(--box-shadow1);
-        font-size: 2rem;
-        font-family: "Urbanist", sans-serif;
-        color: var(--grey100);
-    }
+        flex-wrap: wrap;
+        gap: .5rem 1.75rem;
+        margin-top: 1.5rem;
 
-    .send-email:focus-visible{
-        outline: 5px solid var(--accent2);
-    }
-}
-
-
-@media screen and (max-width:1439px){
-    section.contact-section{
-        .section-title{
-            text-align: center;
-        }
-    }
-}
-
-
-@media screen and (max-width: 768px){
-    section.contact-section{
-        .section-title{
-            padding-top: 100px;
-        }
-
-        .send-email{
-            width: 157px;
-            height: 50px;
-            font-size: 1.5rem;
+        a{
+            display: inline-block;
+            padding-block: .5rem;
         }
     }
 }
