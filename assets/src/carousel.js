@@ -14,7 +14,7 @@ function slider(myContainer, mySlides) {
 
     function increaseInterval() {
         if (slideIndex < slides.length - 1) {
-            showSlide(slideIndex++);
+            showSlide(++slideIndex);
         } else {
             slideIndex = 0;
             showSlide(slideIndex);

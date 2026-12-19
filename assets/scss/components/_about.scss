@@ -87,24 +87,24 @@ section.about-section {
 
                     .skill-set{
                         grid-area: skill-set;
-                        background: linear-gradient(rgba(72, 72, 72, 0.416), rgba(72, 72, 72, 0.416)),url(../img/skill-set.jpg);
+                        background: linear-gradient(rgba(72, 72, 72, 0.416), rgba(72, 72, 72, 0.416)), var(--img-skill-set);
                     }
                     .education{
                         grid-area: education;
-                        background: linear-gradient(rgba(72, 72, 72, 0.416), rgba(72, 72, 72, 0.416)),url(../img/education.jpg);
+                        background: linear-gradient(rgba(72, 72, 72, 0.416), rgba(72, 72, 72, 0.416)), var(--img-education);
                     }
                     .languages{
                         grid-area: languages;
-                        background: linear-gradient(rgba(72, 72, 72, 0.416), rgba(72, 72, 72, 0.416)),url(../img/languages.jpg);
+                        background: linear-gradient(rgba(72, 72, 72, 0.416), rgba(72, 72, 72, 0.416)), var(--img-languages);
                     }
                     .soft-skills{
                         grid-area: soft-skills;
-                        background: linear-gradient(rgba(72, 72, 72, 0.416), rgba(72, 72, 72, 0.416)),url(../img/soft-skills.jpg);
+                        background: linear-gradient(rgba(72, 72, 72, 0.416), rgba(72, 72, 72, 0.416)), var(--img-soft-skills);
                     }
                     .tech-skills{
                         grid-area: tech-skills;
                         align-self: end;
-                        background: linear-gradient(rgba(72, 72, 72, 0.416), rgba(72, 72, 72, 0.416)),url(../img/technical-skills.jpg);
+                        background: linear-gradient(rgba(72, 72, 72, 0.416), rgba(72, 72, 72, 0.416)), var(--img-tech-skills);
                         background-position: bottom !important;
                         
 
@@ -137,7 +137,7 @@ section.about-section {
 
                     .interests{
                         grid-area: interests;
-                        background: linear-gradient(rgba(72, 72, 72, 0.416), rgba(72, 72, 72, 0.416)),url(../img/interests.jpg);
+                        background: linear-gradient(rgba(72, 72, 72, 0.416), rgba(72, 72, 72, 0.416)), var(--img-interests);
                     }
                 } 
 

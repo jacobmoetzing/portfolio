@@ -1,97 +1,92 @@
-import express from "express"
-import fs from "fs"
-import path from "path"
-import { dirname } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import express from "express";
+import fs from "fs";
+import path from "path";
+import { dirname } from "node:path";
+import { fileURLToPath } from "node:url";
 import "dotenv/config";
-import nodemailer from "nodemailer"
-import ejs from "ejs"
-import "dotenv/config"
-    
+import ejs from "ejs";
+import helmet from "helmet";
+import rateLimit from "express-rate-limit";
+
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
-
-const app = express(); 
+const app = express();
 const port = process.env.PORT || 3000;
-const htmlPath = path.join(__dirname, "/assets/pages/index.html")
-const staticPath = path.join(__dirname, "/assets")
+const isProduction = process.env.NODE_ENV === "production";
 
-app.set("view engine", "ejs")
-app.set("views", path.join(__dirname, "/assets/pages/ejs"))
+// Behind the hosting proxy, read the visitor's IP from X-Forwarded-For.
+// Without this, all visitors would share one rate limit.
+if (isProduction) {
+  app.set("trust proxy", 1);
+}
 
-app.use(express.static(staticPath));
-app.use(express.urlencoded({extended: true}));
+// Security middleware
+app.use(
+  helmet({
+    contentSecurityPolicy: {
+      directives: {
+        defaultSrc: ["'self'"],
+        scriptSrc: ["'self'", "'unsafe-inline'"],
+        styleSrc: ["'self'", "'unsafe-inline'"],
+        imgSrc: ["'self'", "data:", "https:"],
+        fontSrc: ["'self'", "data:"],
+        connectSrc: ["'self'"],
+        frameAncestors: ["'none'"],
+        baseUri: ["'self'"],
+        formAction: ["'self'"],
+      },
+    },
+    crossOriginEmbedderPolicy: false,
+  })
+);
 
-app.get("/", (req,res)=>{
-   res.sendFile(htmlPath); 
-})
-app.get("/success", (req, res) => {
-    const { email, message } = req.query;
-    res.render("success", { email, message });
-    
+// Rate limiting
+const limiter = rateLimit({
+  windowMs: 15 * 60 * 1000, // 15 minutes
+  max: 100, // limit each IP to 100 requests per windowMs
+  message: { error: "Too many requests, please try again later" },
+  standardHeaders: true,
+  legacyHeaders: false,
 });
 
-app.post("/send", (req,res)=>{  
-    const formData = req.body;
-   console.log(formData);
-   //res.json({status: "success", message: "Message sent!"});
+const staticPath = path.join(__dirname, "/assets");
+const distPath = path.join(__dirname, "/dist");
+const indexPath = path.join(distPath, "index.html");
 
+app.set("view engine", "ejs");
+app.set("views", path.join(__dirname, "/assets/pages/ejs"));
 
-    const transporter = nodemailer.createTransport({
-        host: process.env.SMTP_HOST,
-        port: process.env.SMTP_PORT,
-        secure: false, // false für Port 587 (STARTTLS), true für 465
-        auth: {
-          user: process.env.SMTP_BREVO,
-          pass: process.env.SMTP_PASS,
-        }
-          
+// The built site. File names are hashed, so they can be cached forever.
+app.use(express.static(distPath, {
+  index: false,
+  maxAge: "1y",
+  immutable: true,
+}));
 
-    });
-    //console.log(process.env.SMTP_PASS);
-    const mailOptions = {
-        from: process.env.SMTP_USER,
-        to: process.env.RECIPIENT_EMAIL,
-        subject: `New message from ${formData.email}`,
-        text: `E-mail: ${formData.email}\nMessage: ${formData.message}`,
-    };
+// Unhashed files used by the 404 page
+for (const dir of ["css", "fonts", "img"]) {
+  app.use(`/${dir}`, express.static(path.join(staticPath, dir)));
+}
 
-    transporter.sendMail(mailOptions, (error, info) => {
-        if (error) {
-            console.error("Error sending email:", error);
-            return res.status(500).json({status: "error", message: "Failed to send email"});
-        } else {
-            console.log("Email sent:", info.response);
-            console.log("formData.email:", formData.email);
-            console.log("formData.message:", formData.message);
-            //return res.redirect(`/success?email=${encodeURIComponent(formData.email)}&message=${encodeURIComponent(formData.message)}`);
-            return res.json({status: "success", message: "Message sent!"}).status(200);
-        }
-    });
-    
-    
+// After the static files, so that loading a page does not use up the limit
+app.use(limiter);
+
+app.get("/", (req, res) => {
+  if (!fs.existsSync(indexPath)) {
+    return res
+      .status(503)
+      .type("text")
+      .send('The site has not been built. Run "npm run build", or use "npm run dev" for development.');
+  }
+  res.setHeader("Cache-Control", "no-cache");
+  res.sendFile(indexPath);
 });
 
-
-
-app.use(function(req, res, next) {
-    res.status(404).render("error", {title: "404"});
+app.use(function (req, res, next) {
+  res.status(404).render("error", { title: "404" });
 });
 
-console.log(__dirname)
-
-
-
-
-
-
-
-
-
-
-
-
-app.listen(port, ()=>{
-    console.log(`Listening on port ${port}`);
-})
-
+app.listen(port, () => {
+  console.log(`Server listening on port ${port}`);
+  console.log(`Environment: ${process.env.NODE_ENV || "development"}`);
+});

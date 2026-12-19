@@ -1,16 +1,33 @@
+# Build outputs
+dist/
 build/
+
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Testing
 coverage/
-npm-debug.log
-box-node-express-skeleton-app/app/config/local.js
-box-node-express-skeleton-app/app/config/production.js
-box-node-express-skeleton-app/app/*_config.json
+
+# Misc
+*.pem
 config.json
 package-lock.json
-
-node_modules/
-.DS_Store
-.gcloudignore
-*.log
-.env
-*.env.local
-*.env.development.local 

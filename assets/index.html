@@ -10,35 +10,20 @@
     <meta name="author" content="Jacob Mötzing">
     <!--Meta SEO TAGS -->
 
-    <meta name="viewport" 
+    <meta name="viewport"
       content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"/>
     <title>Jacob Mötzing | Your Partner for Web Development | Portfolio</title>
-    <link rel="icon" href="../img/Logo.svg" type="image/x-icon">
-    <link rel="preload" href="../css/main.css" as="style">
-    <link rel="stylesheet" href="../css/main.css">
-    <link rel="preload" href="../img/profile-picture.png" as="image">
-    <link rel="preload" href="../img/Hero-Shape.svg" as="image">
-    <link rel="preload" href="../img/html css basics .jpg" as="image">
-    <link rel="preload" href="../img/simple web design honey ecom.jpg" as="image">
-    <link rel="preload" href="../img/gallery website .jpg" as="image">
-    <link rel="preload" href="../img/api.jpg" as="image">
-    <link rel="preload" href="../img/discord bot.jpg" as="image">
-    <link rel="preload" href="../img/backend dev.jpg" as="image">
-    <link rel="preload" href="../img/2d game .jpg" as="image">
-    <link rel="preload" href="../img/smart home ifttt.jpg" as="image">
-    <link rel="preload" href="../img/About Image.png" as="image">
-    <script defer src="../src/menu.js"></script>
-    <script defer src="../src/upButton.js"></script>
-    <script defer src="../src/portfolio.js"></script>
-    <script defer src="../src/carousel.js"></script>
-    <script defer src="../src/form-valid.js"></script>
+    <link rel="icon" href="/img/Logo.svg" type="image/x-icon">
+    <link rel="preload" href="/img/profile-picture.png" as="image">
+    <link rel="preload" href="/img/Hero-Shape.svg" as="image">
+    <script type="module" src="/src/main.js"></script>
 </head>
 <body>
 
-    <a href="" class="btn-to-top"><img src="../img/Button Up.svg" alt=""></a>
+    <a href="#" class="btn-to-top" aria-label="Back to top"><img src="/img/Button Up.svg" alt=""></a>
 
 
-    <div class="off-screen-menu">
+    <nav class="off-screen-menu" id="off-screen-menu" aria-label="Main navigation">
             <div class="menu-container">
                 <a href="#">Home</a>
                 <a href="#skills">Skills</a>
@@ -47,14 +32,14 @@
                 <a href="#contact">Contact</a>
             </div>
 
-    </div>
+        </nav>
     <main>
         <header>
             <nav class="nav">
                 <div class="wrapper">
                     <ul class="nav__items">
                         <li>
-                            <img src="../img/Logo.svg" alt="Logo" class="nav__items__logo">
+                            <img src="/img/Logo.svg" alt="Logo" class="nav__items__logo">
                         </li>
                         <li>
                             <span class="nav__items__text"><a href="#">Home</a></span>
@@ -72,14 +57,14 @@
                             <span class="nav__items__text underline"><a href="#contact">Contact</a></span>
                         </li>
                         <li>
-                            <div class="menu"><img src="../img/Menue.svg" alt=""></div>
+                            <button class="menu" aria-expanded="false" aria-label="Open menu" aria-controls="off-screen-menu"><img src="/img/Menue.svg" alt=""></button>
                         </li>
                     </ul>
                 </div>
             </nav>
         </header>
 
-        
+
             <section class="hero-section">
                 <div class="wrapper">
                     <div class="hero-section__grid-container">
@@ -106,10 +91,10 @@
                             Contact
                         </a>
                         <a href="#" class="btn-hero-scnd btn">Download CV</a>
-                        <a href="#" class="btn-hero-links"><img src="../img/mail.svg" alt="" class="btn-hero-links__icon"><img src="../img/phone.svg" alt="" class="btn-hero-links__icon desktop-icon"><img src="../img/mdi_instagram.svg" alt="" class="btn-hero-links__icon"><img src="../img/discord.svg" alt="" class="btn-hero-links__icon desktop-icon"><img src="../img/github.svg" alt="" class="btn-hero-links__icon"></a>
+                        <a href="#" class="btn-hero-links"><img src="/img/mail.svg" alt="Email" class="btn-hero-links__icon"><img src="/img/phone.svg" alt="Phone" class="btn-hero-links__icon desktop-icon"><img src="/img/mdi_instagram.svg" alt="Instagram" class="btn-hero-links__icon"><img src="/img/discord.svg" alt="Discord" class="btn-hero-links__icon desktop-icon"><img src="/img/github.svg" alt="GitHub" class="btn-hero-links__icon"></a>
                         <div class="shape-container">
-                            <img src="../img/Hero-Shape.svg" alt="" class="shape-container__shape">
-                            <img src="../img/profile-picture.png" alt="IMG" class="shape-container__img">
+                            <img src="/img/Hero-Shape.svg" alt="Decorative shape" class="shape-container__shape">
+                            <img src="/img/profile-picture.png" alt="Jacob Mötzing portrait" class="shape-container__img">
                         </div>
                     </div>
                 </div>
@@ -119,7 +104,7 @@
                 <div class="wrapper">
                     <h1 class="skills-section__title"> My Skills</h1>
                 </div>
-                    
+
                 <div class="skills-section__box-container">
                         <div class="box1 box" >
                             <h1 class="box1__title">Web <br>Development</h1>
@@ -137,9 +122,10 @@
                             <a href="#about" class="box3__btn box-primary-btn">Read More</a>
                         </div>
                 </div>
-                    
-                
-                
+
+
+
+
             </section>
 
 
@@ -149,12 +135,12 @@
                 </div>
                 <div class="content-container">
                     <div class="image-container">
-                        <img src="../img/About Image.png" alt="" class="image-container__img">
+                        <img src="/img/About Image.png" alt="About Jacob Mötzing" class="image-container__img">
                     </div>
                     <div class="info-container">
                         <div class="info-container__about-intro">
-                        <h3>Hi, my name is Jacob Mötzing and I’m a Web and Game Developer as well as a professional UI/UX Designer living in Germany. 
-                            I gained a lot of experience working on lots of challenging projects and submitting each of it at the highest quality possible. </h3> 
+                        <h3>Hi, my name is Jacob Mötzing and I'm a Web and Game Developer as well as a professional UI/UX Designer living in Germany.
+                            I gained a lot of experience working on lots of challenging projects and submitting each of it at the highest quality possible. </h3>
                         </div>
                         <div class="info-container__about-skills">
                             <div class="skill-set">
@@ -177,7 +163,7 @@
                             <div class="tech-skills">
                                 <h3>Technical Skills:</h3>
                                 <div class="img-container">
-                                    <img src="../img/skill-icons_figma-dark.svg" alt=""><img src="../img/devicon_photoshop.svg" alt=""><img src="../img/skill-icons_html.svg" alt=""><img src="../img/vscode-icons_file-type-js-official.svg" alt=""><div class="horizontal-container"><img src="../img/vscode-icons_file-type-ejs.svg" alt=""><img src="../img/skill-icons_expressjs-dark.svg" alt=""></div><img src="../img/vscode-icons_file-type-css.svg" alt=""><img src="../img/additional.svg" alt="">
+                                    <img src="/img/skill-icons_figma-dark.svg" alt="Figma"><img src="/img/devicon_photoshop.svg" alt="Photoshop"><img src="/img/skill-icons_html.svg" alt="HTML"><img src="/img/vscode-icons_file-type-js-official.svg" alt="JavaScript"><div class="horizontal-container"><img src="/img/vscode-icons_file-type-ejs.svg" alt="EJS"><img src="/img/skill-icons_expressjs-dark.svg" alt="Express.js"></div><img src="/img/vscode-icons_file-type-css.svg" alt="CSS"><img src="/img/additional.svg" alt="Additional skills">
                                 </div>
 
                             </div>
@@ -196,50 +182,46 @@
                     <h1 class="section-title">Portfolio</h1>
                 </div>
                 <div class="grid-container">
-                    <div class="card1 card "><h2>Basic HTML/CSS Project</h2><a href="" class="check-out">Check out</a></div>
-                    <div class="card2 card"><h2>Hunter Honey Ecom Design</h2><a href="" class="check-out">Check out</a></div>
-                    <div class="card3 card"><h2>Image Gallery Website</h2><a href="" class="check-out">Check out</a></div>
-                    <div class="card4 card"><h2>API</h2><a href="" class="check-out">Check out</a></div>
-                    <div class="card5 card"><h2>Discord 
+                    <div class="card1 card" data-img-index="0"><h2>Basic HTML/CSS Project</h2><a href="" class="check-out">Check out</a></div>
+                    <div class="card2 card" data-img-index="1"><h2>Hunter Honey Ecom Design</h2><a href="" class="check-out">Check out</a></div>
+                    <div class="card3 card" data-img-index="2"><h2>Image Gallery Website</h2><a href="" class="check-out">Check out</a></div>
+                    <div class="card4 card" data-img-index="3"><h2>API</h2><a href="" class="check-out">Check out</a></div>
+                    <div class="card5 card" data-img-index="4"><h2>Discord
                         Bot
                         </h2><a href="" class="check-out">Check out</a></div>
-                    <div class="card6 card"><h2>Web Backend</h2><a href="" class="check-out">Check out</a></div>
-                    <div class="card7 card"><h2>Basic Web Game</h2><a href="" class="check-out">Check out</a></div>
-                    <div class="card8 card"><h2>Smart Home 
+                    <div class="card6 card" data-img-index="5"><h2>Web Backend</h2><a href="" class="check-out">Check out</a></div>
+                    <div class="card7 card" data-img-index="6"><h2>Basic Web Game</h2><a href="" class="check-out">Check out</a></div>
+                    <div class="card8 card" data-img-index="7"><h2>Smart Home
                         Application</h2><a href="" class="check-out">Check out</a></div>
                 </div>
 
                 <div class="carousel-container">
-                    <div class="card1 card "><h2>Basic HTML/CSS Project</h2><a href="" class="check-out">Check out</a></div>
-                    <div class="card2 card"><h2>Hunter Honey Ecom Design</h2><a href="" class="check-out">Check out</a></div>
-                    <div class="card3 card"><h2>Image Gallery Website</h2><a href="" class="check-out">Check out</a></div>
-                    <div class="card4 card"><h2>API</h2><a href="" class="check-out">Check out</a></div>
-                    <div class="card5 card"><h2>Discord 
+                    <div class="card1 card" data-img-index="0"><h2>Basic HTML/CSS Project</h2><a href="" class="check-out">Check out</a></div>
+                    <div class="card2 card" data-img-index="1"><h2>Hunter Honey Ecom Design</h2><a href="" class="check-out">Check out</a></div>
+                    <div class="card3 card" data-img-index="2"><h2>Image Gallery Website</h2><a href="" class="check-out">Check out</a></div>
+                    <div class="card4 card" data-img-index="3"><h2>API</h2><a href="" class="check-out">Check out</a></div>
+                    <div class="card5 card" data-img-index="4"><h2>Discord
                         Bot
                         </h2><a href="" class="check-out">Check out</a></div>
-                    <div class="card6 card"><h2>Web Backend</h2><a href="" class="check-out">Check out</a></div>
-                    <div class="card7 card"><h2>Basic Web Game</h2><a href="" class="check-out">Check out</a></div>
-                    <div class="card8 card"><h2>Smart Home 
+                    <div class="card6 card" data-img-index="5"><h2>Web Backend</h2><a href="" class="check-out">Check out</a></div>
+                    <div class="card7 card" data-img-index="6"><h2>Basic Web Game</h2><a href="" class="check-out">Check out</a></div>
+                    <div class="card8 card" data-img-index="7"><h2>Smart Home
                         Application</h2><a href="" class="check-out">Check out</a></div>
-                    <a  class="btn-carousel prev"><img src="../img/arrow-left-solid.svg" alt=""></a>
-                    <a  class="btn-carousel next"><img src="../img/arrow-right-solid.svg" alt=""></a>
+                    <button class="btn-carousel prev" aria-label="Previous project"><img src="/img/arrow-left-solid.svg" alt=""></button>
+                    <button class="btn-carousel next" aria-label="Next project"><img src="/img/arrow-right-solid.svg" alt=""></button>
                 </div>
                 <a href="#" class="portfolio-btn">See More</a>
             </section>
             <section class="contact-section" id ="contact">
                 <div class="wrapper"><h1 class="section-title">Contact Me</h1></div>
-                <form >
-                    <input type="email" name="email"id="email" class="email" maxlength="100"  placeholder="E-mail" >
-                    <textarea name="message" id="message" class="message" placeholder="Message" minlength="10" maxlength="10000"></textarea>
-                    <button type="submit" class="submit">Send</button>
-                    <div id="error"></div>
-                </form>
+                <!-- Put your public contact address here -->
+                <a href="mailto:your-email@example.com?subject=Portfolio%20inquiry" class="send-email">Send Email</a>
 
             </section>
 
 
         <footer>
-            <h3> &#169;	Jacob Mötzing 2025</h3>
+            <h3> &#169; Jacob Mötzing 2025</h3>
         </footer>
     </main>
 </body>

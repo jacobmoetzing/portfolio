@@ -3,17 +3,63 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="icon" href="../img/Logo.svg" type="image/x-icon">
-    <link rel="stylesheet" href="../css/404.css">
+    <title>404 - Page Not Found</title>
+    <link rel="icon" href="/img/Logo.svg" type="image/x-icon">
+    <link rel="stylesheet" href="/css/main.css">
+    <style>
+        .page-404 {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            text-align: center;
+            background: var(--gradient2);
+            color: var(--grey100);
+        }
+        .page-404__code {
+            font-size: 8rem;
+            font-family: "Archivo Black", sans-serif;
+            color: var(--secondary1);
+            line-height: 1;
+            margin-bottom: 1rem;
+        }
+        .page-404__message {
+            font-size: 1.5rem;
+            font-family: "Urbanist", sans-serif;
+            margin-bottom: 2rem;
+            max-width: 400px;
+        }
+        .page-404__link {
+            display: inline-block;
+            padding: 1rem 2rem;
+            font-size: 1.1rem;
+            font-family: "Urbanist", sans-serif;
+            background: var(--secondary1);
+            color: var(--primary3);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        .page-404__link:hover {
+            background: var(--secondary2);
+            transform: translateY(-2px);
+        }
+        @media (max-width: 768px) {
+            .page-404__code {
+                font-size: 5rem;
+            }
+            .page-404__message {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
 </head>
 <body>
  <section class="page-404">
     <h1 class="page-404__code"><%= title %></h1>
     <p class="page-404__message">Page not found. Get back:</p>
     <a href="/" class="page-404__link">Homepage</a>
-
-  </section>   
+  </section>
 </body>
 </html>
-
