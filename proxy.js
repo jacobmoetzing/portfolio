@@ -8,5 +8,6 @@ export function proxy(request) {
   return NextResponse.rewrite(request.nextUrl, { status: 404 });
 }
 
-// Leave out Next.js files and what is in public/. Put further files in public/files/.
-export const config = { matcher: "/((?!_next/|files/|logo\\.svg$).*)" };
+// Leave out Next.js files, robots.txt, sitemap.xml and what is in public/.
+// Put further files in public/files/.
+export const config = { matcher: "/((?!_next/|files/|robots\\.txt$|sitemap\\.xml$|logo\\.svg$).*)" };

@@ -11,6 +11,7 @@ import HoldButton from "./HoldButton";
 import LanguageHint from "./LanguageHint";
 import MagneticButtons from "./MagneticButtons";
 import SkeletonImage from "./SkeletonImage";
+import StructuredData from "./StructuredData";
 
 // The first project is shown large
 const projects = { honey, game, gallery, discord };
@@ -114,6 +115,7 @@ export default function Home({ lang }) {
       </main>
 
       <Footer />
+      <StructuredData lang={lang} />
       <MagneticButtons />
       {lang === "en" && <LanguageHint href={paths.de} />}
     </>
