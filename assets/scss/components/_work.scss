@@ -42,10 +42,19 @@
         font-size: 1rem;
     }
 
-    &__link{
-        display: inline-block;
-        margin-top: .5rem;
-        padding-block: .4rem;
+    &__links{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0 1.5rem;
+
+        a{
+            padding-block: .4rem;
+        }
+    }
+
+    // A tall screenshot: keep its header visible where the tile is cropped
+    &--arcade img{
+        object-position: top;
     }
 }
 
@@ -53,27 +62,14 @@
     .work__grid{
         grid-template-columns: 7fr 5fr;
         grid-template-areas:
-            "honey honey"
-            "game gallery"
-            "game discord";
+            "arcade gallery"
+            "arcade discord";
         gap: 4rem 2.5rem;
     }
 
-    .project--honey{
-        grid-area: honey;
-
-        .project__image{
-            aspect-ratio: 21 / 9;
-        }
-
-        h3{
-            font-size: var(--text-h2);
-        }
-    }
-
     // As tall as the two projects beside it
-    .project--game{
-        grid-area: game;
+    .project--arcade{
+        grid-area: arcade;
         display: flex;
         flex-direction: column;
 

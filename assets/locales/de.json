@@ -15,9 +15,9 @@
   "work": {
     "title": "Ausgewählte Projekte",
     "open": "Projekt ansehen",
+    "code": "Quellcode",
     "projects": {
-      "honey": { "title": "Hunter Honey", "text": "Design für einen Onlineshop, der Honig verkauft.", "tags": ["UI/UX-Design", "Onlinehandel"], "alt": "Wireframe-Skizzen auf Papier" },
-      "game": { "title": "Browserspiel", "text": "Ein kleines Spiel, das direkt im Browser läuft.", "tags": ["Spieleentwicklung"], "alt": "Leuchtschrift mit den Worten Game over" },
+      "arcade": { "title": "Pixel Arcade", "text": "Zehn Retro-Pixelspiele im Browser, von Pong bis zu Laserrätseln.", "tags": ["Spieleentwicklung", "React", "Canvas"], "alt": "Startseite von Pixel Arcade mit neun bunten Pixelspielen, darunter Pong, Snake und Breakout" },
       "gallery": { "title": "Bildergalerie", "text": "Eine Website zum Stöbern in einer Bildersammlung.", "tags": ["Webentwicklung"], "alt": "Laptop mit einer Seite voller Fotos" },
       "discord": { "title": "Discord-Bot", "text": "Ein Bot, der auf Discord-Servern arbeitet.", "tags": ["Backend"], "alt": "Smartphone mit App-Symbolen" }
     }

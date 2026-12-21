@@ -1,9 +1,8 @@
 import about from "@/assets/img/about.webp";
 import portrait from "@/assets/img/portrait.webp";
+import arcade from "@/assets/img/work-arcade-1200.webp";
 import discord from "@/assets/img/work-discord-1200.webp";
 import gallery from "@/assets/img/work-gallery-1200.webp";
-import game from "@/assets/img/work-game-1200.webp";
-import honey from "@/assets/img/work-honey-1600.webp";
 import { content, mailto, paths, shared } from "@/lib/content";
 import Footer from "./Footer";
 import Header from "./Header";
@@ -13,8 +12,8 @@ import MagneticButtons from "./MagneticButtons";
 import SkeletonImage from "./SkeletonImage";
 import StructuredData from "./StructuredData";
 
-// The first project is shown large
-const projects = { honey, game, gallery, discord };
+// The first project gets the tall tile
+const projects = { arcade, gallery, discord };
 
 export default function Home({ lang }) {
   const t = content[lang];
@@ -47,7 +46,10 @@ export default function Home({ lang }) {
           <div className="work__grid">
             {Object.entries(projects).map(([id, image]) => {
               const project = t.work.projects[id];
-              const url = shared.projectLinks[id];
+              const links = [
+                [t.work.open, shared.projectLinks[id]],
+                [t.work.code, shared.projectCode[id]],
+              ].filter(([, url]) => url);
               return (
                 <article className={`project project--${id}`} key={id}>
                   <SkeletonImage className="project__image" src={image} alt={project.alt} />
@@ -56,10 +58,12 @@ export default function Home({ lang }) {
                   <ul className="project__tags">
                     {project.tags.map((tag) => <li key={tag}>{tag}</li>)}
                   </ul>
-                  {url && (
-                    <a className="project__link" href={url} aria-label={`${t.work.open}: ${project.title}`}>
-                      {t.work.open}
-                    </a>
+                  {links.length > 0 && (
+                    <p className="project__links">
+                      {links.map(([label, url]) => (
+                        <a key={url} href={url} aria-label={`${label}: ${project.title}`}>{label}</a>
+                      ))}
+                    </p>
                   )}
                 </article>
               );
