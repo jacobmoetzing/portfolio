@@ -18,7 +18,7 @@
     "code": "Quellcode",
     "projects": {
       "arcade": { "title": "Pixel Arcade", "text": "Zehn Retro-Pixelspiele im Browser, von Pong bis zu Laserrätseln.", "tags": ["Spieleentwicklung", "React", "Canvas"], "alt": "Startseite von Pixel Arcade mit neun bunten Pixelspielen, darunter Pong, Snake und Breakout" },
-      "gallery": { "title": "Bildergalerie", "text": "Eine Website zum Stöbern in einer Bildersammlung.", "tags": ["Webentwicklung"], "alt": "Laptop mit einer Seite voller Fotos" },
+      "unterwegs": { "title": "Unterwegs", "text": "Meine Reisegalerie mit Fotos, sortiert nach Ort und Datum, und einer Karte.", "tags": ["Webentwicklung", "Next.js", "Supabase"], "alt": "Startseite von Unterwegs mit der Überschrift „Orte & Momente“ und Fotos vom Gardasee" },
       "discord": { "title": "Discord-Bot", "text": "Ein Bot, der auf Discord-Servern arbeitet.", "tags": ["Backend"], "alt": "Smartphone mit App-Symbolen" }
     }
   },

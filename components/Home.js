@@ -2,7 +2,7 @@ import about from "@/assets/img/about.webp";
 import portrait from "@/assets/img/portrait.webp";
 import arcade from "@/assets/img/work-arcade-1200.webp";
 import discord from "@/assets/img/work-discord-1200.webp";
-import gallery from "@/assets/img/work-gallery-1200.webp";
+import unterwegs from "@/assets/img/work-unterwegs-1200.webp";
 import { content, mailto, paths, shared } from "@/lib/content";
 import Footer from "./Footer";
 import Header from "./Header";
@@ -13,7 +13,7 @@ import SkeletonImage from "./SkeletonImage";
 import StructuredData from "./StructuredData";
 
 // The first project gets the tall tile
-const projects = { arcade, gallery, discord };
+const projects = { arcade, unterwegs, discord };
 
 export default function Home({ lang }) {
   const t = content[lang];

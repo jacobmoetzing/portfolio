@@ -62,7 +62,7 @@
     .work__grid{
         grid-template-columns: 7fr 5fr;
         grid-template-areas:
-            "arcade gallery"
+            "arcade unterwegs"
             "arcade discord";
         gap: 4rem 2.5rem;
     }
@@ -84,8 +84,8 @@
         }
     }
 
-    .project--gallery{
-        grid-area: gallery;
+    .project--unterwegs{
+        grid-area: unterwegs;
     }
 
     .project--discord{
